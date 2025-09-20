@@ -13,7 +13,7 @@ import {
 export default function App() {
   // Chat State
   const [messages, setMessages] = useState([
-    { id: '1', text: 'Hi!', sender: 'other' },
+    { id: '1', text: 'Hello!', sender: 'other' },
     { id: '2', text: 'hello?', sender: 'me' },'How are your feeling today?', sender: 'other' },
   ]);
   const [input, setInput] = useState('');
